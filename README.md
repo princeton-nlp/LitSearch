@@ -55,6 +55,10 @@ python3 -m eval.reranking.rerank --retrieval_results_file results/onehop/prerera
 
 If you have any questions related to the code or the paper, feel free to email Anirudh (`anirudh.ajith@princeton.edu`). If you encounter any problems when using the code, or want to report a bug, you can open an issue. Please try to specify the problem with details so we can help you better and quicker!
 
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). The LitSearch data is hosted on HuggingFace at [`princeton-nlp/LitSearch`](https://huggingface.co/datasets/princeton-nlp/LitSearch) and is released under the [Open Data Commons Attribution License (ODC-By) v1.0](https://opendatacommons.org/licenses/by/1-0/). The retrieval corpus is derived from S2ORC, and the individual papers remain subject to their original licenses. See [DATA_LICENSE.md](DATA_LICENSE.md) for details.
+
 ## Citation
 
 Please cite our paper if you use LitSearch in your work:
