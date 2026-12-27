@@ -67,8 +67,11 @@ def receive_permutation(item, permutation, rank_start, rank_end):
     return item
 
 def permutation_pipeline(model: OPENAIBaseEngine, item: dict, rank_start: int, rank_end: int, index_type: str) -> dict:
-    decrement_rate = (rank_end - rank_start) // 5
-    min_count = (rank_end - rank_start) // 2
+    if rank_end <= rank_start:
+        return item
+
+    decrement_rate = max(1, (rank_end - rank_start) // 5)
+    min_count = max(1, (rank_end - rank_start) // 2)
     
     while rank_end - rank_start >= min_count:
         try:
